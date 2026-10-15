@@ -99,13 +99,10 @@ function getRoleRank(badge: string): number | null {
   if (lower.includes("president") && !lower.includes("vice") && !lower.includes("youth") && !lower.includes("deputy")) return 1;
   if (lower.includes("deputy president") && lower.includes("business")) return 3;
   if (lower.includes("deputy president")) return 2;
-  if (lower.includes("vice chairperson")) return 4;
-  if (lower.includes("chairperson") || lower.includes("chair")) return 5;
-  if (lower.includes("secretary")) return 6;
-  if (lower.includes("youth president")) return 7;
-  if (lower.includes("youth chairperson")) return 8;
-  if (lower.includes("speaker")) return 9;
-  if (lower.includes("women")) return 10;
+  if (lower.includes("chairperson") || lower.includes("chair")) return 4;
+  if (lower.includes("secretary")) return 5;
+  if (lower.includes("speaker")) return 6;
+  if (lower.includes("women")) return 7;
   return null;
 }
 

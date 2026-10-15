@@ -35,7 +35,9 @@ export const metadata: Metadata = {
     "new direction",
     "membership",
     "Thabiso Mabetwa",
-    "Tidimalo Tsatsi",
+    "Calvin Nkosi",
+    "Princess Lobisa Chokwe",
+    "Audrey Mokone",
   ],
   authors: [{ name: "African Royal Rainbow Congress" }],
   icons: {
