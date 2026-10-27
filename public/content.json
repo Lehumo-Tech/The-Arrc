@@ -431,26 +431,6 @@
     {
       "id": "static-news-7",
       "type": "news",
-      "title": "ARRC Unveils Ward 132 Campaign Billboard for Local Elections",
-      "subtitle": "Tenecious Sello Mokholo announced as Councillor Candidate for City of Johannesburg",
-      "description": "The African Royal Rainbow Congress has unveiled its first campaign billboard ahead of the 4 November 2026 local government elections, featuring Tenecious Sello Mokholo as the party's Councillor Candidate for Ward 132 in the City of Johannesburg. The billboard carries the slogan \"Your Voice. Your Rights. Our Future.\" and the rallying call \"Together, we build a better tomorrow!\"",
-      "content": "The billboard, prominently displayed across Ward 132, marks the ARRC's formal entry into the Johannesburg municipal elections. It features the party's signature rainbow branding and positions the ARRC as the voice of residents who have been forgotten by the established parties.\n\nTenecious Sello Mokholo, who also serves as the ARRC's National Speaker, said: \"This billboard is more than a campaign poster — it is a contract with the people of Ward 132. We are saying: your voice matters, your rights will be defended, and together we will build a better tomorrow. For too long, our communities have been ignored. The ARRC is here to change that.\"\n\nThe campaign centres on three pillars — Your Voice, Your Rights, and Our Future — reflecting the party's commitment to transparent governance, accountable leadership, and community-driven development. The ARRC encourages all eligible voters in Ward 132 to register and make their voices heard on 4 November 2026.\n\nMembership is open to all South Africans aged 16 and above for just R20 per year. Join the movement today.",
-      "imageUrl": "/news/mokholo-ward-132-billboard.jpeg",
-      "category": "Campaigns",
-      "date": "2026-08-28",
-      "location": null,
-      "status": "published",
-      "featured": true,
-      "sortOrder": 7,
-      "metadata": {
-        "thumbnailUrl": "/news/mokholo-ward-132-billboard.jpeg"
-      },
-      "createdAt": "2026-07-09T00:00:00.000Z",
-      "updatedAt": "2026-07-09T00:00:00.000Z"
-    },
-    {
-      "id": "static-news-8",
-      "type": "news",
       "title": "ARRC Announces Princess Lobisa Chokwe as Deputy President / Business Affairs",
       "subtitle": "Campaign poster unveiled ahead of 04 November 2026 local elections",
       "description": "The African Royal Rainbow Congress has unveiled the campaign poster for Princess Lobisa Chokwe, the party's candidate for Deputy President / Business Affairs. The poster carries the rallying call \"Together we build a better tomorrow!\" and the slogan \"Your Voice. Your Rights. Our Future.\" as the ARRC gears up for the 04 November 2026 elections.",
@@ -461,7 +441,7 @@
       "location": null,
       "status": "published",
       "featured": true,
-      "sortOrder": 8,
+      "sortOrder": 7,
       "metadata": {
         "thumbnailUrl": "/news/poster-lobisa-chokwe-deputy-president.jpeg"
       },
@@ -469,7 +449,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-news-9",
+      "id": "static-news-8",
       "type": "news",
       "title": "ARRC Launches \"Claim Back the Local Economy\" Campaign",
       "subtitle": "New poster calls on South Africans to reclaim township businesses",
@@ -481,7 +461,7 @@
       "location": null,
       "status": "published",
       "featured": true,
-      "sortOrder": 9,
+      "sortOrder": 8,
       "metadata": {
         "thumbnailUrl": "/news/poster-claim-back-local-economy.jpeg"
       },
@@ -489,7 +469,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-news-10",
+      "id": "static-news-9",
       "type": "news",
       "title": "ARRC Unveils \"Take Back Your Power\" Manifesto Poster",
       "subtitle": "Six-point plan for a better South Africa presented to voters",
@@ -501,7 +481,7 @@
       "location": null,
       "status": "published",
       "featured": true,
-      "sortOrder": 10,
+      "sortOrder": 9,
       "metadata": {
         "thumbnailUrl": "/news/poster-take-back-your-power.jpeg"
       },
@@ -509,7 +489,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-news-11",
+      "id": "static-news-10",
       "type": "news",
       "title": "ARRC Appoints Audrey Mokone as National Chairperson of Women's Movement",
       "subtitle": "Leadership poster unveiled: \"Empowering Women. Empowering Nations. Building a New Tomorrow Together.\"",
@@ -521,7 +501,7 @@
       "location": null,
       "status": "published",
       "featured": true,
-      "sortOrder": 11,
+      "sortOrder": 10,
       "metadata": {
         "thumbnailUrl": "/news/poster-womens-movement-chairperson.jpeg"
       },
@@ -769,24 +749,6 @@
     {
       "id": "static-leader-6",
       "type": "leader",
-      "title": "Tenecious Mokholo",
-      "subtitle": "National Speaker",
-      "description": "Tenecious Mokholo serves as the National Speaker of the African Royal Rainbow Congress (ARRC). As the official voice of the movement, Speaker Mokholo is responsible for articulating the party's vision, policies, and positions to the public, the media, and across all nine provinces. A compelling orator and principled communicator, he ensures that the ARRC's message of transparency, justice, progress, and unity reaches every South African community.",
-      "content": null,
-      "imageUrl": "/leaders/speaker.jpeg",
-      "category": "nec",
-      "date": null,
-      "location": null,
-      "status": "published",
-      "featured": false,
-      "sortOrder": 6,
-      "metadata": {},
-      "createdAt": "2026-07-09T00:00:00.000Z",
-      "updatedAt": "2026-07-09T00:00:00.000Z"
-    },
-    {
-      "id": "static-leader-7",
-      "type": "leader",
       "title": "Audrey Mokone",
       "subtitle": "National Chairperson of Women's Movement",
       "description": "Audrey Mokone serves as the National Chairperson of the Women's Movement of the African Royal Rainbow Congress (ARRC). A passionate advocate for women's empowerment, equality, and inclusion, Chairperson Mokone leads the party's agenda to uplift women across all nine provinces — ensuring that women's voices shape the ARRC's policies, programmes, and leadership at every level. Her guiding belief: \"Empowering women. Empowering nations. Building a new tomorrow together.\"",
@@ -797,7 +759,7 @@
       "location": null,
       "status": "published",
       "featured": false,
-      "sortOrder": 7,
+      "sortOrder": 6,
       "metadata": {},
       "createdAt": "2026-07-09T00:00:00.000Z",
       "updatedAt": "2026-07-09T00:00:00.000Z"
@@ -927,26 +889,6 @@
     {
       "id": "static-gallery-7",
       "type": "gallery",
-      "title": "Ward 132 Campaign Billboard — Tenecious Sello Mokholo",
-      "subtitle": null,
-      "description": "ARRC Councillor Candidate billboard for Ward 132, City of Johannesburg. \"Your Voice. Your Rights. Our Future.\"",
-      "content": null,
-      "imageUrl": "/gallery/mokholo-ward-132-billboard.jpeg",
-      "category": null,
-      "date": null,
-      "location": null,
-      "status": "published",
-      "featured": false,
-      "sortOrder": 7,
-      "metadata": {
-        "badge": "Billboard"
-      },
-      "createdAt": "2026-07-09T00:00:00.000Z",
-      "updatedAt": "2026-07-09T00:00:00.000Z"
-    },
-    {
-      "id": "static-gallery-8",
-      "type": "gallery",
       "title": "Deputy President Campaign Poster — Princess Lobisa Chokwe",
       "subtitle": null,
       "description": "ARRC Deputy President / Business Affairs candidate poster. \"Together we build a better tomorrow!\" Vote 04 November 2026.",
@@ -957,7 +899,7 @@
       "location": null,
       "status": "published",
       "featured": false,
-      "sortOrder": 8,
+      "sortOrder": 7,
       "metadata": {
         "badge": "Campaign Poster"
       },
@@ -965,7 +907,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-gallery-9",
+      "id": "static-gallery-8",
       "type": "gallery",
       "title": "Claim Back the Local Economy",
       "subtitle": null,
@@ -977,7 +919,7 @@
       "location": null,
       "status": "published",
       "featured": false,
-      "sortOrder": 9,
+      "sortOrder": 8,
       "metadata": {
         "badge": "Policy Poster"
       },
@@ -985,7 +927,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-gallery-10",
+      "id": "static-gallery-9",
       "type": "gallery",
       "title": "Take Back Your Power — 6-Point Plan",
       "subtitle": null,
@@ -997,7 +939,7 @@
       "location": null,
       "status": "published",
       "featured": false,
-      "sortOrder": 10,
+      "sortOrder": 9,
       "metadata": {
         "badge": "Manifesto Poster"
       },
@@ -1005,7 +947,7 @@
       "updatedAt": "2026-07-09T00:00:00.000Z"
     },
     {
-      "id": "static-gallery-11",
+      "id": "static-gallery-10",
       "type": "gallery",
       "title": "National Chairperson of Women's Movement — Audrey Mokone",
       "subtitle": null,
@@ -1017,7 +959,7 @@
       "location": null,
       "status": "published",
       "featured": false,
-      "sortOrder": 11,
+      "sortOrder": 10,
       "metadata": {
         "badge": "Campaign Poster"
       },
