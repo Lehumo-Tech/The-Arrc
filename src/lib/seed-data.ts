@@ -51,10 +51,7 @@ export type ContentItemDTO = {
 export const LEADERS = [
   { title: "Thabiso Mabetwa", subtitle: "President & Commander in Chief", description: "Thabiso Mabetwa is the President and Commander in Chief of the African Royal Rainbow Congress (ARRC). As the principal leader of the movement, President Mabetwa provides strategic direction and serves as the foremost representative of the organisation.", imageUrl: `/leaders/president.jpeg`, featured: true, sortOrder: 1 },
   { title: "Calvin Nkosi", subtitle: "Deputy President", description: "Calvin Nkosi serves as the Deputy President of the African Royal Rainbow Congress (ARRC). As the second-in-command of the movement, Deputy President Nkosi deputises for the President and plays a central role in guiding the organisation's strategic direction, governance, and national mobilisation efforts. A principled leader and committed advocate for the people, he ensures that the ARRC remains accountable, transparent, and rooted in the communities it serves.", imageUrl: `/leaders/deputy-president-nkosi.jpeg`, featured: false, sortOrder: 2 },
-  { title: "Princess Lobisa Chokwe", subtitle: "Deputy President / Business Affairs", description: "Princess Lobisa Chokwe serves as the Deputy President / Business Affairs of the African Royal Rainbow Congress (ARRC). A champion for economic empowerment and township entrepreneurship, Deputy President Chokwe leads the party's agenda to reclaim local economies for South Africans — ensuring that spaza shops, salons, taverns, and small businesses in our communities belong to and benefit the people who live there. Her guiding belief: \"Together we build a better tomorrow.\"", imageUrl: `/leaders/deputy-president.jpeg`, featured: false, sortOrder: 3 },
-  { title: "Aaron Matsimela", subtitle: "Chairperson", description: "Aaron Matsimela is the Chairperson of the African Royal Rainbow Congress (ARRC). A visionary leader and passionate advocate for social justice, economic empowerment, and the restoration of African dignity.", imageUrl: `/leaders/chairperson.jpeg`, featured: false, sortOrder: 4 },
-  { title: "Johanna Mapeko", subtitle: "Secretary General", description: "Johanna Mapeko serves as the Secretary General of the African Royal Rainbow Congress (ARRC), the chief administrative officer of the organisation.", imageUrl: `/leaders/secretary-general.png`, featured: false, sortOrder: 5 },
-  { title: "Audrey Mokone", subtitle: "National Chairperson of Women's Movement", description: "Audrey Mokone serves as the National Chairperson of the Women's Movement of the African Royal Rainbow Congress (ARRC). A passionate advocate for women's empowerment, equality, and inclusion, Chairperson Mokone leads the party's agenda to uplift women across all nine provinces — ensuring that women's voices shape the ARRC's policies, programmes, and leadership at every level. Her guiding belief: \"Empowering women. Empowering nations. Building a new tomorrow together.\"", imageUrl: `/leaders/womens-movement-chairperson.jpeg`, featured: false, sortOrder: 6 },
+  { title: "Aaron Matsimela", subtitle: "Chairperson", description: "Aaron Matsimela is the Chairperson of the African Royal Rainbow Congress (ARRC). A visionary leader and passionate advocate for social justice, economic empowerment, and the restoration of African dignity.", imageUrl: `/leaders/chairperson.jpeg`, featured: false, sortOrder: 3 },
 ];
 
 /* ════════════════════════════════════════════════════════════════════════
@@ -122,15 +119,6 @@ export const VIDEOS = [
     sortOrder: 3,
     metadata: { videoUrl: `${VIDEO_BASE}/arrc-campaign.mp4`, thumbnailUrl: "/videos/thumbnails/arrc-campaign.jpg", duration: "3:45" },
   },
-  {
-    title: "SG Johanna Mapeko — LGBTQ Press Conference",
-    description: "Secretary General Johanna Mapeko addresses the press on ARRC's stance on LGBTQ rights and equality for all South Africans.",
-    imageUrl: "/videos/thumbnails/secretary-general-lgbtq.jpg",
-    date: null,
-    featured: false,
-    sortOrder: 4,
-    metadata: { videoUrl: `${VIDEO_BASE}/secretary-general-lgbtq.mp4`, thumbnailUrl: "/videos/thumbnails/secretary-general-lgbtq.jpg", duration: "5:12" },
-  },
 ];
 
 /* ════════════════════════════════════════════════════════════════════════
@@ -143,10 +131,8 @@ export const GALLERY = [
   { title: "Community Supporters", description: "Community members showing their support for the ARRC.", imageUrl: "/events/voter-registration-weekend-president.jpeg", badge: "Community" },
   { title: "Campaign Trail", description: "On the campaign trail across South Africa.", imageUrl: "/events/door-to-door-soweto-ward-14.jpeg", badge: "Campaign" },
   { title: "Door-to-Door Campaign — Mathibestad", description: "ARRC volunteers engaging with residents in Mathibestad, North-West Province.", imageUrl: "/gallery/door-to-door-campaign.jpeg", badge: "Campaign" },
-  { title: "Deputy President Campaign Poster — Princess Lobisa Chokwe", description: "ARRC Deputy President / Business Affairs candidate poster. \"Together we build a better tomorrow!\" Vote 04 November 2026.", imageUrl: "/gallery/poster-lobisa-chokwe-deputy-president.jpeg", badge: "Campaign Poster" },
   { title: "Claim Back the Local Economy", description: "ARRC campaign to return township businesses — spaza shops, salons, taverns — to South Africans. Vote ARRC, 04 November 2026.", imageUrl: "/gallery/poster-claim-back-local-economy.jpeg", badge: "Policy Poster" },
   { title: "Take Back Your Power — 6-Point Plan", description: "The ARRC's six-point promise: Education & Skills, Jobs & Growth, Industry & Innovation, South Africans First, Safe & Accountable Governance, Empowering Communities.", imageUrl: "/gallery/poster-take-back-your-power.jpeg", badge: "Manifesto Poster" },
-  { title: "National Chairperson of Women's Movement — Audrey Mokone", description: "ARRC Women's Movement leadership poster. \"Empowering Women. Empowering Nations. Building a New Tomorrow Together.\" Pillars: Women Empowerment, Equality & Inclusion, Unity in Diversity, Leadership & Development.", imageUrl: "/gallery/poster-womens-movement-chairperson.jpeg", badge: "Campaign Poster" },
 ];
 
 /* ════════════════════════════════════════════════════════════════════════
@@ -238,7 +224,7 @@ export const NEWS = [
     title: "ARRC Holds First Community Engagement Forum in Soshanguve",
     subtitle: "Residents raise concerns about service delivery and safety",
     description: "On 28 June 2026, the ARRC held its first Community Engagement Forum in Soshanguve, giving residents a direct platform to raise concerns about service delivery, infrastructure, and community safety with party leadership.",
-    content: "Secretary General Johanna Mapeko facilitated the forum, which drew over 200 residents. Key issues raised included water shortages, electricity outages, inadequate policing, and youth unemployment. Mapeko committed the ARRC to producing a community report and following up with relevant authorities. \"This is what democracy looks like — leaders listening to the people,\" she said.",
+    content: "The ARRC facilitated the forum, which drew over 200 residents. Key issues raised included water shortages, electricity outages, inadequate policing, and youth unemployment. The ARRC committed to producing a community report and following up with relevant authorities. \"This is what democracy looks like — leaders listening to the people,\" a party representative said.",
     imageUrl: "/news/news-community-2026.jpg",
     category: "Community",
     date: "2026-06-28",
@@ -257,17 +243,6 @@ export const NEWS = [
     sortOrder: 6,
   },
   {
-    title: "ARRC Announces Princess Lobisa Chokwe as Deputy President / Business Affairs",
-    subtitle: "Campaign poster unveiled ahead of 04 November 2026 local elections",
-    description: "The African Royal Rainbow Congress has unveiled the campaign poster for Princess Lobisa Chokwe, the party's candidate for Deputy President / Business Affairs. The poster carries the rallying call \"Together we build a better tomorrow!\" and the slogan \"Your Voice. Your Rights. Our Future.\" as the ARRC gears up for the 04 November 2026 elections.",
-    content: "Princess Lobisa Chokwe has been announced as the ARRC's candidate for Deputy President / Business Affairs, a role that will place her at the centre of the party's economic empowerment and enterprise agenda.\n\nThe campaign poster, featuring the ARRC's signature rainbow branding, was unveiled ahead of the 04 November 2026 local government elections. It positions Chokwe as a champion for South African entrepreneurs and small business owners, with the slogan \"Together we build a better tomorrow!\" reflecting the party's commitment to inclusive economic growth.\n\n\"For too long, the wealth of our nation has been concentrated in the hands of a few while township businesses struggle,\" said Chokwe. \"The ARRC is here to change that. We will ensure that small local businesses — spaza shops, salons, taverns, and every enterprise in our communities — belong to and benefit South Africans.\"\n\nThe ARRC encourages all supporters to share the campaign poster and make their voices heard on 04 November 2026.",
-    imageUrl: "/news/poster-lobisa-chokwe-deputy-president.jpeg",
-    category: "Campaigns",
-    date: "2026-08-31",
-    featured: true,
-    sortOrder: 7,
-  },
-  {
     title: "ARRC Launches \"Claim Back the Local Economy\" Campaign",
     subtitle: "New poster calls on South Africans to reclaim township businesses",
     description: "The African Royal Rainbow Congress has launched its \"Claim Back the Local Economy\" campaign with a bold new poster that calls on South Africans to take back ownership of small local businesses — spaza shops, hair salons, beauty parlours, taverns, and shebeens — in our townships. The campaign launches ahead of the 04 November 2026 elections.",
@@ -276,7 +251,7 @@ export const NEWS = [
     category: "Policy",
     date: "2026-09-01",
     featured: true,
-    sortOrder: 8,
+    sortOrder: 7,
   },
   {
     title: "ARRC Unveils \"Take Back Your Power\" Manifesto Poster",
@@ -287,18 +262,7 @@ export const NEWS = [
     category: "Manifesto",
     date: "2026-09-01",
     featured: true,
-    sortOrder: 9,
-  },
-  {
-    title: "ARRC Appoints Audrey Mokone as National Chairperson of Women's Movement",
-    subtitle: "Leadership poster unveiled: \"Empowering Women. Empowering Nations. Building a New Tomorrow Together.\"",
-    description: "The African Royal Rainbow Congress has appointed Audrey Mokone as the National Chairperson of the Women's Movement. The announcement poster carries the slogan \"Empowering Women. Empowering Nations. Building a New Tomorrow Together.\" and outlines four pillars: Women Empowerment, Equality & Inclusion, Unity in Diversity, and Leadership & Development.",
-    content: "Audrey Mokone has been appointed as the National Chairperson of the Women's Movement of the African Royal Rainbow Congress (ARRC), a role that will place her at the forefront of the party's agenda to uplift women across all nine provinces.\n\nThe leadership poster, featuring the ARRC's signature branding, was unveiled as part of the party's broader campaign to ensure women's voices shape the ARRC's policies, programmes, and leadership at every level. It carries the slogan: \"Empowering Women. Empowering Nations. Building a New Tomorrow Together.\"\n\nThe poster outlines four pillars of the Women's Movement:\n\n1. **Women Empowerment** — equipping women with the tools, opportunities, and confidence to lead.\n2. **Equality & Inclusion** — ensuring women are represented and respected in every sphere of society.\n3. **Unity in Diversity** — bringing women together across cultures, languages, and communities.\n4. **Leadership & Development** — building the next generation of women leaders in South Africa.\n\n\"For too long, women have been sidelined in the decisions that shape our nation,\" said Chairperson Mokone. \"The ARRC is here to change that. When we empower women, we empower nations. Together, we are building a new tomorrow.\"\n\nThe ARRC encourages all supporters to share the leadership poster and join the Women's Movement as the party marches toward the 04 November 2026 elections.",
-    imageUrl: "/news/poster-womens-movement-chairperson.jpeg",
-    category: "Campaigns",
-    date: "2026-09-01",
-    featured: true,
-    sortOrder: 10,
+    sortOrder: 8,
   },
 ];
 

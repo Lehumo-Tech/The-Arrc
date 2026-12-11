@@ -85,9 +85,7 @@ function getBadgeIcon(badge: string) {
   const lower = badge.toLowerCase();
   if (lower.includes("president") && !lower.includes("vice") && !lower.includes("youth")) return Star;
   if (lower.includes("vice president")) return Shield;
-  if (lower.includes("women")) return Heart;
   if (lower.includes("chairperson") || lower.includes("chair")) return Crown;
-  if (lower.includes("secretary")) return Swords;
   return UserCircle;
 }
 
@@ -95,11 +93,8 @@ function getBadgeIcon(badge: string) {
 function getRoleRank(badge: string): number | null {
   const lower = badge.toLowerCase();
   if (lower.includes("president") && !lower.includes("vice") && !lower.includes("youth") && !lower.includes("deputy")) return 1;
-  if (lower.includes("deputy president") && lower.includes("business")) return 3;
   if (lower.includes("deputy president")) return 2;
-  if (lower.includes("chairperson") || lower.includes("chair")) return 4;
-  if (lower.includes("secretary")) return 5;
-  if (lower.includes("women")) return 6;
+  if (lower.includes("chairperson") || lower.includes("chair")) return 3;
   return null;
 }
 
